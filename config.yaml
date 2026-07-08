@@ -1,0 +1,25 @@
+# PeopleCount — default configuration.
+# These mirror the CLI flags. Copy and edit per deployment site.
+
+model:
+  weights: weights/best.pt  # ESP fine-tuned Character model (symlink to esp/best.pt)
+  conf: 0.20                # ESP-style confidence threshold
+  imgsz: 960                # ESP inference resolution
+  device: null              # cpu | cuda | mps | null (auto)
+
+counting:
+  line: null               # [x1, y1, x2, y2] virtual line, or null to disable
+  invert_line: false       # flip which direction counts as "in"
+
+privacy:
+  blur_faces: false        # blur head regions on displayed/saved frames
+  no_image_retention: false  # process-and-discard: only aggregate numbers on disk
+
+io:
+  input: input             # default source folder
+  output: output           # default annotated output folder
+
+output:
+  save_annotated: output   # path to annotated image/video, or null
+  csv: null                # path for per-frame counts
+  json: null               # path for summary + samples

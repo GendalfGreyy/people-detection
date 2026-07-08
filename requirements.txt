@@ -1,0 +1,11 @@
+# Core
+numpy>=1.24
+opencv-python>=4.8
+supervision>=0.29
+
+# Detection engine.
+# NOTE: Ultralytics YOLO is AGPL-3.0. For a closed-source commercial product
+# you must either open-source your application under AGPL, obtain an Ultralytics
+# Enterprise license, or swap in a permissively licensed detector.
+# See LICENSE_NOTICE.md before selling.
+ultralytics>=8.3
